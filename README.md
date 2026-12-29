@@ -61,5 +61,3 @@ Teknik Informatika — Fakultas Ilmu Komputer, Universitas Sriwijaya
 GitHub: [@fathiralif](https://github.com/fathiralif) · Email: [fathiralifdev@gmail.com](mailto:fathiralifdev@gmail.com)
 
 ---
-
-*Catatan: Seluruh tulisan dan materi proyek dalam repositori ini merupakan milik Fathir Alif kecuali disebutkan lain.*
