@@ -1,39 +1,65 @@
-<p align="center">
-  <img src="./assets/banner.svg" alt="Fathir Alif - Informatics Engineering" width="100%" />
-</p>
+# fathir-portfolio
 
-<p align="center">
-  <a href="https://github.com/fathiralif/fathir-portfolio">
-    <img src="https://img.shields.io/badge/Portfolio-fathir--portfolio-059669?style=flat-square&labelColor=0d1517" alt="Portfolio Repo" />
-  </a>
-  <a href="https://github.com/fathiralif">
-    <img src="https://img.shields.io/badge/GitHub-%40fathiralif-047857?style=flat-square&labelColor=0d1517" alt="GitHub" />
-  </a>
-  <a href="mailto:fathiralifdev@gmail.com">
-    <img src="https://img.shields.io/badge/Email-fathiralifdev%40gmail.com-065f46?style=flat-square&labelColor=0d1517" alt="Email" />
-  </a>
-</p>
+Repositori website portofolio pribadi **Fathir Alif** — mahasiswa Teknik Informatika Universitas Sriwijaya dengan fokus pada *machine learning*, *computer vision*, dan *data engineering*.
 
-Informatics Engineering student at **Universitas Sriwijaya** focused on applied machine learning, computer vision, OCR pipelines, and data-driven engineering. Currently building my personal portfolio site in [`fathir-portfolio`](https://github.com/fathiralif/fathir-portfolio).
+**Status:** Dalam Pengembangan  
+**Repositori:** [`fathiralif/fathir-portfolio`](https://github.com/fathiralif/fathir-portfolio)
 
-### Currently Exploring
+---
 
-- Building large-scale OCR and computer vision pipelines for real-world datasets (~350,000 electricity meter photos in [`Deteksi-tahun-produksi-meteran-pln`](https://github.com/Gorlock3/Deteksi-tahun-produksi-meteran-pln))
-- Training custom machine learning models to improve automated manufacturing-year detection accuracy
-- Benchmarking time-series forecasting models (**SARIMAX**, **Random Forest**, **LSTM**, and **GRU**) — presented for the 8th Annual Research Seminar (2026) at Fasilkom UNSRI
-- Designing an interactive, animated portfolio website
+## Ringkasan
 
-### Programs & Credentials
+Repositori ini menyimpan *source code* dan dokumentasi untuk website portofolio pribadi saya. Website ini dirancang sebagai pusat dokumentasi proyek perangkat lunak, publikasi riset, catatan teknis, dan perjalanan akademik.
 
-- **ASEAN Ahead Cross-Country Peer Mentorship (2027 cohort)** — Selected among 140 participants
-- **Getting Started with Data** — IBM SkillsBuild (October 2026)
+## Rencana Bagian Website
+
+- **Tentang Saya** — Latar belakang akademik di Fakultas Ilmu Komputer, Universitas Sriwijaya, beserta fokus utama di *applied machine learning*, OCR, dan *computer vision*.
+- **Proyek Pilihan** — Pembahasan detail arsitektur pipeline, eksperimen, dan hasil dari proyek-proyek teknis.
+- **Riset** — Ringkasan serta referensi publikasi ilmiah dan seminar akademik.
+- **Program & Sertifikasi** — Program mentorship, pelatihan teknis, dan kredensial pilihan.
+- **Kontak** — Tautan langsung untuk kolaborasi, diskusi riset, dan peluang kerja sama.
+
+## Proyek & Riset yang Akan Ditampilkan
+
+### Deteksi Tahun Produksi Meteran Listrik (`Deteksi-tahun-produksi-meteran-pln`)
+Proyek kolaborasi pipeline *computer vision* dan OCR otomatis untuk mendeteksi serta merekam tahun produksi dari sekitar ~350.000 foto meteran listrik ke dalam spreadsheet Excel terstruktur.
+- **Repositori:** [`Gorlock3/Deteksi-tahun-produksi-meteran-pln`](https://github.com/Gorlock3/Deteksi-tahun-produksi-meteran-pln)
+- **Teknologi:** Python, OpenCV, EasyOCR, PaddleOCR (`paddle.inference`), PyTorch, NumPy, Pillow, openpyxl
+
+### Studi Komparasi Peramalan Harga Ayam (*Time-Series Forecasting*, 2026)
+Penelitian yang dievaluasi melalui *peer review* dengan membandingkan performa arsitektur **SARIMAX**, **Random Forest**, **LSTM**, dan **GRU**, diterima untuk publikasi dan presentasi pada **8th Annual Research Seminar** (Fakultas Ilmu Komputer, Universitas Sriwijaya, November 2026).
+
+## Program & Kredensial Pilihan
+
+- **ASEAN Ahead Cross-Country Peer Mentorship (angkatan 2027)** — Terpilih dari 140 peserta
+- **Getting Started with Data** — IBM SkillsBuild (Oktober 2026)
 - **AI Career Readiness Program** — ASEAN Digital Academy (September 2026)
-- **GCI World (April 2026 cohort)** — Matsuo-Iwasawa Laboratory, The University of Tokyo
+- **GCI World (angkatan April 2026)** — Program *data science* dan *machine learning*, Matsuo-Iwasawa Laboratory, The University of Tokyo
 
-### Core Stack
+## Tech Stack Utama
 
-`Python 3.13` · `OpenCV` · `PyTorch` · `EasyOCR` · `PaddleOCR` · `NumPy` · `Pillow` · `openpyxl` · `Git` · `Linux (WSL 2)` · `Google Colab` · `Streamlit Community Cloud`
+| Kategori | Teknologi & Tools |
+| :--- | :--- |
+| **Bahasa & Runtime** | Python 3.13 |
+| **Computer Vision & OCR** | OpenCV, EasyOCR, PaddleOCR (`paddle.inference`), Pillow |
+| **Deep Learning & Data** | PyTorch, torchvision, NumPy, openpyxl |
+| **Platform & Workflow** | Git, GitHub, Linux (Ubuntu / WSL 2), Google Colab, Streamlit Community Cloud |
 
-<p align="center">
-  <img src="./assets/telemetry.svg" alt="GitHub Telemetry" width="100%" />
-</p>
+## Roadmap Pengembangan
+
+- [x] Membuat repositori `fathir-portfolio`
+- [ ] Menentukan *framework frontend* dan konsep animasi/layout
+- [ ] Membangun halaman responsif untuk Tentang, Proyek, dan Riset
+- [ ] Menambahkan visual proyek, metrik hasil, dan tautan repositori
+- [ ] Menambahkan tautan kontak (GitHub, LinkedIn, email)
+- [ ] *Deploy* website dan menghubungkan custom domain
+
+## Pembuat
+
+**Fathir Alif**  
+Teknik Informatika — Fakultas Ilmu Komputer, Universitas Sriwijaya  
+GitHub: [@fathiralif](https://github.com/fathiralif) · Email: [fathiralifdev@gmail.com](mailto:fathiralifdev@gmail.com)
+
+---
+
+*Catatan: Seluruh tulisan dan materi proyek dalam repositori ini merupakan milik Fathir Alif kecuali disebutkan lain.*
