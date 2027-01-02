@@ -1,0 +1,10 @@
+{
+  "exposure": 1.0,
+  "whiteBalance": {
+    "temperature": 0.02,
+    "tint": 0.0
+  },
+  "contrast": 1.04,
+  "saturation": 1.02,
+  "vibrance": 0.08
+}
