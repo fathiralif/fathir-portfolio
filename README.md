@@ -53,6 +53,9 @@ Penelitian yang dievaluasi melalui *peer review* dengan membandingkan performa a
 - [ ] Menambahkan visual proyek, metrik hasil, dan tautan repositori
 - [ ] Menambahkan tautan kontak (GitHub, LinkedIn, email)
 - [ ] *Deploy* website dan menghubungkan custom domain
+Accessibility & Motion
+- Animations prioritize GPU-composited properties (`transform` and `opacity`) to keep scrolling smooth across devices.
+- Respects `prefers-reduced-motion` preferences so motion-sensitive visitors get a clean, static reading flow.
 
 ## Pembuat
 
