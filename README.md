@@ -61,3 +61,12 @@ Teknik Informatika — Fakultas Ilmu Komputer, Universitas Sriwijaya
 GitHub: [@fathiralif](https://github.com/fathiralif) · Email: [fathiralifdev@gmail.com](mailto:fathiralifdev@gmail.com)
 
 ---
+
+## Architecture Notes
+- Static client-side build for fast initial load and minimal hosting overhead.
+- Phased rollouts focusing on responsive layout, lightweight motion, and project showcases.
+
+## Roadmap
+- [x] Initial repository setup and core layout
+- [ ] Interactive animations and motion tuning
+- [ ] Case study previews and final performance pass
